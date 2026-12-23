@@ -7,6 +7,7 @@ The image is a silver-grey British Shorthair cat sitting perfectly upright
 beside a knocked-over mustard-yellow coffee mug, staring at the camera with
 huge round copper eyes while a dark coffee spill spreads across the pale
 oak table. The cat clearly did not knock over that mug.
+Kucing abu-abu duduk tegak, mug mustard tumpah, genangan kopi di meja.
 """
 
 import base64
